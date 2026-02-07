@@ -1,0 +1,4 @@
+mido>=1.2.10
+pretty_midi>=0.9.0
+numpy>=1.21.0
+pygame>=2.5.0
